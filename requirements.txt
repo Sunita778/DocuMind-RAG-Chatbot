@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+faiss-cpu
+transformers
+accelerate
+torch
+requests
+streamlit
+python-multipart
+tqdm
+python-dotenv
+numpy
+PyMuPDF
